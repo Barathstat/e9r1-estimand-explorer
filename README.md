@@ -1,3 +1,18 @@
+ # ICH E9(R1) Clinical Estimand & Sensitivity Simulator
+
+[![Shiny App](https://img.shields.io/badge/Shiny-Live_Demo-blue?logo=r&style=for-the-badge)](https://barath-raju.shinyapps.io/e9r1-estimand-explorer/)
+[![Documentation](https://img.shields.io/badge/Data_Dictionary-PDF-green?style=for-the-badge)](docs/data_dictionary.pdf)
+[![R](https://img.shields.io/badge/R-4.3%2B-276DC3?logo=r&style=for-the-badge)](https://www.r-project.org/)
+
+An interactive biostatistics and regulatory data science application demonstrating **ICH E9(R1) estimands**, **MMRM longitudinal modeling**, and **dynamic tipping point sensitivity analysis** for Phase III clinical trials.
+
+### 🔗 Live Deployment
+Explore the deployed application on shinyapps.io:  
+**[https://barath-raju.shinyapps.io/e9r1-estimand-explorer/](https://barath-raju.shinyapps.io/e9r1-estimand-explorer/)**
+
+
+
+
 # `e9r1-estimand-explorer`
 ### Interactive ICH E9(R1) Clinical Estimand & Sensitivity Simulator
 
